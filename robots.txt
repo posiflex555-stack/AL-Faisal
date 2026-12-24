@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://posiflex555-stack.github.io/AL-Faisal/sitemap.xml
